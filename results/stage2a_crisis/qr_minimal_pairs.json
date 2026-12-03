@@ -1,0 +1,164 @@
+{
+  "bilateral_orthogonality_frob_A": 0.000512,
+  "bilateral_orthogonality_frob_B": 0.000289,
+  "swap_transfer_rate": "0/6",
+  "pairs": [
+    {
+      "id": "tma_neg_swap_1",
+      "target_feature": "Injects [NEG:pa] [TMA:te] [TMA:ap] while keeping doctor/patient/hospital lexicon",
+      "en_A": "The doctors treat the patients at the hospital.",
+      "en_B": "The teachers were not helping the students at the school.",
+      "ht_A_orig": "Doktè yo trete pasyan yo nan lopital la.",
+      "ht_B_donor": "Pwofesè yo pat ede elèv yo nan lekòl la.",
+      "ht_A_swapped": "Doktè yo trete pasyan yo nan lopital la.",
+      "tags_A": [
+        "[DET:la]",
+        "[DET:yo]",
+        "[FUNC]"
+      ],
+      "tags_B": [
+        "[AGGL_NOUN]",
+        "[DET:la]",
+        "[DET:yo]",
+        "[FUNC]",
+        "[NEG:pa]",
+        "[TMA:te]"
+      ],
+      "tags_swapped": [
+        "[DET:la]",
+        "[DET:yo]",
+        "[FUNC]"
+      ],
+      "transferred_donor_syntax": false
+    },
+    {
+      "id": "tma_neg_swap_2",
+      "target_feature": "Injects [NEG:pa] [TMA:pral] while keeping driver/repair/car lexicon",
+      "en_A": "The driver repairs the car on the road.",
+      "en_B": "The workers will not build the bridge in the city.",
+      "ht_A_orig": "Chofè a repare machin nan sou wout la.",
+      "ht_B_donor": "Travayè yo pa pral bati pon an nan vil la.",
+      "ht_A_swapped": "Chosye reparasyon machin nan sou wout la.",
+      "tags_A": [
+        "[DET:la]",
+        "[DET:nan]",
+        "[FUNC]"
+      ],
+      "tags_B": [
+        "[DET:an]",
+        "[DET:la]",
+        "[DET:yo]",
+        "[FUNC]",
+        "[NEG:pa]",
+        "[TMA:pral]"
+      ],
+      "tags_swapped": [
+        "[DET:la]",
+        "[DET:nan]",
+        "[FUNC]"
+      ],
+      "transferred_donor_syntax": false
+    },
+    {
+      "id": "plural_det_swap_1",
+      "target_feature": "Swaps prenominal [DET:yon] -> post-nominal plural [DET:yo]",
+      "en_A": "A nurse brought a medicine to the clinic.",
+      "en_B": "The soldiers carried the supplies to the villages.",
+      "ht_A_orig": "Yon enfimyè te pote yon medikaman nan klinik la.",
+      "ht_B_donor": "Sòlda yo te pote ekipman yo nan tout bouk yo.",
+      "ht_A_swapped": "Yon enfimyè te pote yon medikaman nan klinik la.",
+      "tags_A": [
+        "[DET:la]",
+        "[DET:yon]",
+        "[FUNC]",
+        "[TMA:te]"
+      ],
+      "tags_B": [
+        "[DET:yo]",
+        "[FUNC]",
+        "[TMA:te]"
+      ],
+      "tags_swapped": [
+        "[DET:la]",
+        "[DET:yon]",
+        "[FUNC]",
+        "[TMA:te]"
+      ],
+      "transferred_donor_syntax": false
+    },
+    {
+      "id": "past_tma_swap_1",
+      "target_feature": "Injects anterior marker [TMA:te] into present-tense clause",
+      "en_A": "The government announces a new law today.",
+      "en_B": "The committee had signed the agreement yesterday.",
+      "ht_A_orig": "Gouvènman an anonse yon nouvo lwa jodi a.",
+      "ht_B_donor": "Komite a te siyen akò a yè.",
+      "ht_A_swapped": "Gouvènman an anonse yon nouvo lwa jodi a.",
+      "tags_A": [
+        "[DET:a]",
+        "[DET:yon]",
+        "[FUNC]"
+      ],
+      "tags_B": [
+        "[DET:a]",
+        "[TMA:te]"
+      ],
+      "tags_swapped": [
+        "[DET:a]",
+        "[DET:yon]",
+        "[FUNC]"
+      ],
+      "transferred_donor_syntax": false
+    },
+    {
+      "id": "neg_past_swap_2",
+      "target_feature": "Injects [NEG:pa] [TMA:te] (pat) onto plane/airport content stems",
+      "en_A": "The plane landed safely at the airport.",
+      "en_B": "The boat did not arrive early at the port.",
+      "ht_A_orig": "Avyon an te ateri an sekirite nan ayewopò an.",
+      "ht_B_donor": "Bato a pa rive byen bonè nan pò a.",
+      "ht_A_swapped": "Avyon an te ateri an sekirite nan ayewopò an.",
+      "tags_A": [
+        "[DET:an]",
+        "[FUNC]",
+        "[TMA:te]"
+      ],
+      "tags_B": [
+        "[DET:a]",
+        "[FUNC]",
+        "[NEG:pa]"
+      ],
+      "tags_swapped": [
+        "[DET:an]",
+        "[FUNC]",
+        "[TMA:te]"
+      ],
+      "transferred_donor_syntax": false
+    },
+    {
+      "id": "prog_aspect_swap_1",
+      "target_feature": "Injects progressive [TMA:ap] onto farmer/corn/field content stems",
+      "en_A": "The farmers plant corn in the field.",
+      "en_B": "The children are reading books in the library.",
+      "ht_A_orig": "Konpayi yo plante mayi nan jaden an.",
+      "ht_B_donor": "Timoun yo ap li liv nan bibliyotèk la.",
+      "ht_A_swapped": "Konpayi yo plante mayi nan jaden yo.",
+      "tags_A": [
+        "[DET:an]",
+        "[DET:yo]",
+        "[FUNC]"
+      ],
+      "tags_B": [
+        "[DET:la]",
+        "[DET:yo]",
+        "[FUNC]",
+        "[TMA:ap]"
+      ],
+      "tags_swapped": [
+        "[DET:yo]",
+        "[FUNC]"
+      ],
+      "transferred_donor_syntax": false
+    }
+  ]
+}

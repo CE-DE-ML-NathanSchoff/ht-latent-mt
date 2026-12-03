@@ -1,0 +1,21 @@
+.venv/
+.venv-win/
+__pycache__/
+*.pyc
+
+# Model weights & checkpoints
+*.pt
+*.bin
+*.safetensors
+checkpoints*/
+
+# Raw/cached datasets & archives
+*.tar.gz
+*.zip
+data/opus_cache/
+data/stage2_raw/
+data/ntrex128/
+data/*.jsonl
+
+# Large intermediate eval caches
+results/*/partial_eval_state.json
